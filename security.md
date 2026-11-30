@@ -28,3 +28,5 @@ the source repository.
 Wickra Exchange never transmits your API keys anywhere except the exchange you
 configured. Use withdrawal-disabled keys, test against exchange testnets first, and
 never place secret keys in a browser or client-side context.
+
+The project-wide security policy of the Wickra ecosystem is on [wickra.org/security](https://wickra.org/security).

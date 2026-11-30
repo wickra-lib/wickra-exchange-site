@@ -13,3 +13,21 @@ Wickra Exchange implements one typed `Exchange` trait in Rust and re-exports it 
 ## Ecosystem
 - [Wickra](https://wickra.org): The core streaming-indicator library the exchange client is built on.
 - [Docs](https://docs.wickra.org): Documentation for the Wickra core.
+
+## Pages
+
+- [Demo](https://exchange.wickra.org/demo): the indicator core running in the browser.
+- [Benchmarks](https://exchange.wickra.org/benchmarks): measured cost, with the commands that reproduce it.
+- [About](https://exchange.wickra.org/about): what it is, who it is for, how it is built.
+- [Wickra Exchange for Rust](https://exchange.wickra.org/api/rust): install line and a first example.
+- [Wickra Exchange for Python](https://exchange.wickra.org/api/python): install line and a first example.
+- [Wickra Exchange for Node.js](https://exchange.wickra.org/api/node): install line and a first example.
+- [Wickra Exchange for C and C++](https://exchange.wickra.org/api/c): install line and a first example.
+- [Wickra Exchange for C#](https://exchange.wickra.org/api/csharp): install line and a first example.
+- [Wickra Exchange for Go](https://exchange.wickra.org/api/go): install line and a first example.
+- [Wickra Exchange for Java](https://exchange.wickra.org/api/java): install line and a first example.
+- [Wickra Exchange for R](https://exchange.wickra.org/api/r): install line and a first example.
+
+## Ecosystem
+
+- [Wickra ecosystem](https://wickra.org/llms.txt): the core library, its documentation and all products built on it.
