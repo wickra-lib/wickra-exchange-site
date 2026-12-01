@@ -4,12 +4,14 @@ title: Wickra Exchange — one typed API across ten crypto exchanges
 titleTemplate: false
 
 hero:
-  name: "Wickra Exchange"
+  name: "Wickra Exchange "
   text: "One typed API. Ten exchanges."
   tagline: "Market data and signed order execution across 10 crypto exchanges, in eight languages. One compile-time-typed Exchange trait, built on the Wickra core."
   image:
     src: /wickra-mark.svg
     alt: Wickra Exchange
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub
