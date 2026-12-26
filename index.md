@@ -133,5 +133,5 @@ live execution with zero glue.
 
 > ⚠️ **Real orders move real money.** Every signed-execution path is
 > safety-critical. Use withdrawal-disabled keys, test against exchange testnets
-> first, and never put secret keys in a browser or client. Wickra Exchange is not
-> a trading system and comes with no warranty — use at your own risk.
+> first, and never put secret keys in a browser or client.
+> The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.

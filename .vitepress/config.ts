@@ -96,7 +96,6 @@ export default defineConfig({
 
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Demo', link: '/demo' },
       { text: 'Live', link: 'https://live.wickra.org' },
       { text: 'Benchmarks', link: '/benchmarks' },
       {

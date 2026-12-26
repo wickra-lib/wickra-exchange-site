@@ -16,7 +16,6 @@ Wickra Exchange implements one typed `Exchange` trait in Rust and re-exports it 
 
 ## Pages
 
-- [Demo](https://exchange.wickra.org/demo): the indicator core running in the browser.
 - [Benchmarks](https://exchange.wickra.org/benchmarks): measured cost, with the commands that reproduce it.
 - [About](https://exchange.wickra.org/about): what it is, who it is for, how it is built.
 - [Wickra Exchange for Rust](https://exchange.wickra.org/api/rust): install line and a first example.

@@ -31,13 +31,15 @@ that drive a backtest drive live execution.
 
 ## Open source
 
-Wickra Exchange is released under the **MIT OR Apache-2.0** license — permissive,
-OSI-approved, free for any use including commercial. Source, issues and releases live
-on [GitHub](https://github.com/wickra-lib/wickra-exchange).
+Shared traits, types and connectivity live in `wickra-exchange-core`, the ten venues on
+top of it in `wickra-exchange` — both in
+[one repository](https://github.com/wickra-lib/wickra-exchange). License:
+[MIT](https://github.com/wickra-lib/wickra-exchange/blob/main/LICENSE-MIT) or
+[Apache-2.0](https://github.com/wickra-lib/wickra-exchange/blob/main/LICENSE-APACHE).
 
 ## Disclaimer
 
-Wickra Exchange is a software library, **not** a trading system, and is provided
-**as-is with no warranty**. Real orders move real money; every signed-execution path
-is safety-critical. Use withdrawal-disabled keys, test against exchange testnets
-first, never put secret keys in a browser or client, and use it at your own risk.
+Real orders move real money; every signed-execution path is safety-critical. Use
+withdrawal-disabled keys, test against exchange testnets first, and never put secret
+keys in a browser or client.
+The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.
