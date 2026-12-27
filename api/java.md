@@ -1,7 +1,7 @@
 # Java
 
 An FFM (Panama) wrapper over the C ABI. The same `Exchange` API — a paper account
-fills through the wickra-backtest engine behind the trait a live venue uses.
+fills by the cost rules of wickra-backtest, and a live venue answers to the same calls.
 
 ```xml
 <!-- Maven Central -->

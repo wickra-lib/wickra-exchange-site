@@ -1,8 +1,8 @@
 # Rust
 
 The native crate. One typed `Exchange` trait spans all ten venues; a
-`PaperExchange` fills deterministically through the wickra-backtest engine
-behind the same trait.
+`PaperExchange` fills deterministically by the cost rules of
+wickra-backtest behind the same trait.
 
 ```bash
 cargo add wickra-exchange

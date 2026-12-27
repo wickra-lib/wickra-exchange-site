@@ -4,7 +4,7 @@ Wickra Exchange is a streaming-native crypto-exchange client: one compile-time-t
 `Exchange` trait that spans the ten largest venues — Binance, OKX, Bybit, Coinbase,
 Upbit, Bitget, Gate.io, Kraken, KuCoin and HTX — behind bespoke authentication and
 WebSocket state machines. Market data *and* signed order execution live behind the
-same API, in eight languages.
+same API, in nine languages.
 
 ## What makes it different
 

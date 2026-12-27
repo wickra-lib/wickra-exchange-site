@@ -6,7 +6,7 @@ titleTemplate: false
 hero:
   name: "Wickra Exchange "
   text: "One typed API. Ten exchanges."
-  tagline: "Market data and signed order execution across 10 crypto exchanges, in eight languages. One compile-time-typed Exchange trait, built on the Wickra core."
+  tagline: "Market data and signed order execution across 10 crypto exchanges, in nine languages. One compile-time-typed Exchange trait, built on the Wickra core."
   image:
     src: /wickra-mark.svg
     alt: Wickra Exchange
@@ -34,11 +34,11 @@ features:
     title: Exact decimals
     details: Prices and quantities in the order layer are exact Decimal, never f64. Market-data streams are pull-based (poll_events), so the same surface crosses the C ABI to every binding — including single-threaded R.
   - icon: 📦
-    title: Eight languages, zero deps
-    details: "Native Rust, Python and Node.js plus a C ABI that C, C++, C#, Go, Java and R link against. No third-party runtime dependencies. No WASM: signed trading needs raw sockets and secret keys a browser forbids."
+    title: Nine languages, zero deps
+    details: "Native Rust, Python and Node.js plus a C ABI that C, C++, C#, Go, Java and R link against. No third-party runtime dependencies. The WASM package has the paper and replay exchanges only: signed trading needs raw sockets and secret keys a browser forbids."
   - icon: 🔁
     title: Paper equals live
-    details: PaperExchange is a first-class Exchange that simulates fills through the wickra-backtest engine. The same strategy runs paper ↔ live by swapping the implementation — nothing else changes.
+    details: PaperExchange is a first-class Exchange that simulates fills with the fee and slippage rules of wickra-backtest. The same strategy runs paper ↔ live by swapping the implementation — nothing else changes.
   - icon: 📈
     title: Microstructure-native
     details: "Funding, open interest, liquidations and long/short ratio arrive as the exact typed shapes wickra-core consumes (DerivativesTick, OrderBook, TradePrint, CrossSection) — feeding 515 indicators and the backtester with zero glue."
@@ -62,7 +62,7 @@ use wickra_exchange::{Exchange, Execution, MarketData, OrderRequest, PaperExchan
 let market = Symbol::new("BTC", "USDT");
 
 // A paper account is a first-class Exchange: it fills deterministically
-// through the wickra-backtest engine — the same API a live venue uses.
+// by the cost rules of wickra-backtest — the same API a live venue uses.
 let mut exchange = PaperExchange::new()
     .with_fees(dec!(1), dec!(5))       // maker / taker basis points
     .with_slippage_bps(dec!(10))

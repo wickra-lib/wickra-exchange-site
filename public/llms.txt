@@ -1,6 +1,6 @@
 # Wickra Exchange
 
-> One typed API across ten crypto exchanges — unified market data and signed order execution, in ten languages, built on the Wickra core. A single compile-time-typed `Exchange` trait spans the ten largest venues, with the same surface exposed to Rust, Python, Node, C, C++, C#, Go, Java, and R over a C ABI.
+> One typed API across ten crypto exchanges — unified market data and signed order execution, in nine languages, built on the Wickra core. A single compile-time-typed `Exchange` trait spans the ten largest venues, with the same surface exposed to Rust, Python, Node, C, C++, C#, Go, Java, and R over a C ABI.
 
 Wickra Exchange implements one typed `Exchange` trait in Rust and re-exports it to Python (PyO3), Node (napi-rs), and — via a C ABI (cbindgen) — C, C++, C#, Go, Java, and R. It covers spot and derivatives across Binance, OKX, Bybit, Coinbase, Upbit, Bitget, Gate.io, Kraken, KuCoin, and HTX: market data, order lifecycle, derivatives (positions/leverage/margin), extended ops (batch/OCO), and private WebSocket user-data + execution streams. Released under the MIT OR Apache-2.0 license.
 

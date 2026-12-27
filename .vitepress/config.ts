@@ -31,7 +31,7 @@ const structuredData = {
       operatingSystem: 'Windows, macOS, Linux',
       programmingLanguage: ['Rust', 'Python', 'JavaScript', 'C', 'C++', 'C#', 'Go', 'Java', 'R'],
       description:
-        'One typed API across ten crypto exchanges — market data and signed order execution, in ten languages, built on the Wickra core.',
+        'One typed API across ten crypto exchanges — market data and signed order execution, in nine languages, built on the Wickra core.',
       license: 'https://github.com/wickra-lib/wickra-exchange#license',
       publisher: { '@id': 'https://exchange.wickra.org/#organization' },
     },
@@ -45,7 +45,7 @@ const SEO = productSite('https://exchange.wickra.org', 'Wickra Exchange')
 export default defineConfig({
   title: 'Wickra Exchange',
   description:
-    'One typed API across ten crypto exchanges — market data and signed order execution, in ten languages. Built on the Wickra core.',
+    'One typed API across ten crypto exchanges — market data and signed order execution, in nine languages. Built on the Wickra core.',
   lang: 'en-US',
   cleanUrls: true,
 
