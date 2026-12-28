@@ -63,37 +63,6 @@ jobs:
         with:
           node-version: '22'
 
-      # The demo runs the indicator core, so its bundle follows wickra's release,
-      # not this product's. npm rewrites package.json and the lockfile together;
-      # a sed on package.json alone would leave `npm ci` refusing the mismatch.
-      - name: Read the core's released version
-        id: core
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -euo pipefail
-          tag=$(gh api repos/wickra-lib/wickra/releases/latest -q '.tag_name')
-          version="${tag#v}"
-          if ! printf '%s' "$version" | grep -qE '^[0-9]+\.[0-9]+\.[0-9]+$'; then
-            echo "::error::wickra's latest release tag '${tag}' is not a plain vX.Y.Z; refusing to write it"
-            exit 1
-          fi
-          echo "version=$version" >> "$GITHUB_OUTPUT"
-          echo "wickra's latest release is ${version}"
-
-      - name: Follow the core's release in the demo bundle
-        env:
-          C: ${{ steps.core.outputs.version }}
-        # The point of the step is to move the lockfile; the version is the tag
-        # wickra's release job just published, read from the API above.
-        run: | # zizmor: ignore[adhoc-packages]
-          set -euo pipefail
-          if grep -q "\"wickra-wasm\": \"^${C}\"" package.json; then
-            echo "already on wickra-wasm ^${C}"
-            exit 0
-          fi
-          npm install --package-lock-only --ignore-scripts --no-audit --no-fund "wickra-wasm@^${C}"
-
       # One file, read-only, at the commit site_current.py pinned. It lands
       # beside the site and is excluded from git, so the commit below cannot
       # pick it up.
@@ -101,7 +70,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: wickra-lib/.github
-          ref: d683af6320d14973d311968842600b332b7d3e79
+          ref: 809fe92f7c7379839aa7b551ad5737a9cd12788d
           path: .wickra-org
           sparse-checkout: scripts/sync-counts.mjs
           sparse-checkout-cone-mode: false

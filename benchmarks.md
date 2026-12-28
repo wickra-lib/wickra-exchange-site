@@ -3,13 +3,7 @@ title: Benchmarks
 description: "Connectivity throughput is dominated by the network, not by CPU, so the benchmarks here measure the CPU-bound work the library does per request — the parts that must not become…"
 ---
 
-# Benchmarks
-
-::: tip Looking for the indicator library's numbers?
-This page is about Wickra Exchange. Wickra's own indicator benchmarks — the
-comparison against TA-Lib, talipp, pandas-ta and the other Rust TA crates —
-live at [wickra.org](https://wickra.org/benchmarks).
-:::
+# Wickra Exchange benchmarks
 
 Connectivity throughput is dominated by the network, not by CPU, so the
 benchmarks here measure the **CPU-bound work the library does per request** —
@@ -112,5 +106,3 @@ The binding figures were measured on one machine (Windows, AMD Ryzen 9 9950X)
 with each language's own release toolchain. They will move with the toolchain and
 the platform; the shape of the table — a hundred-nanosecond boundary, a
 microsecond or two of marshalling — is the part that travels.
-
-The numbers above are the ones in the repository's [`BENCHMARKS.md`](https://github.com/wickra-lib/wickra-exchange/blob/main/BENCHMARKS.md), measured with the commands it names.

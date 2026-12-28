@@ -1,8 +1,8 @@
 # Node.js
 
 Native napi-rs bindings over the Rust core. The same `Exchange` API — a paper
-account fills through the wickra-backtest engine behind the trait a live venue
-uses.
+account fills by the cost rules of wickra-backtest, and a live venue answers to the
+same calls.
 
 ```bash
 npm install wickra-exchange
